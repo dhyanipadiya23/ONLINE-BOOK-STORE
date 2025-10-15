@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+
+    <title>All Art Books - Online Book Store</title>
+     <script>
+    function addToCart() {
+        alert("📚 Book added to cart successfully!");
+        const cartCountElement = document.getElementById("cartCount");
+        let count = parseInt(cartCountElement.textContent);
+        cartCountElement.textContent = count + 1;
+    }
+</script>
+</head>
+<body style="background-color:rgb(246, 233, 248);">
+    <nav class="navbar navbar-expand-lg navbar-light bg-light shadow mb-3">
+  <div class="container-fluid">
+    <a class="navbar-brand fw-medium" href="#">📚The Book Vault </a>
+    <!-- <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarGenres" aria-controls="navbarGenres" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button> -->
+
+    <div class="collapse navbar-collapse" id="navbarGenres">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="home.html">Home</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="genresDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+             Book Genres
+          </a>
+          <ul class="dropdown-menu" aria-labelledby="genresDropdown">
+            <li><a class="dropdown-item" href="fiction.html">Fictional</a></li>
+            <li><a class="dropdown-item" href="sci-fiction.html">sci-Fiction</a></li>
+            <li><a class="dropdown-item" href="manga.html">Manga</a></li>
+            <li><a class="dropdown-item" href="horror.html">Horror</a></li>
+          </ul>
+        </li>
+      </ul>
+      <form class="d-flex me-3" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search books..." aria-label="Search">
+        <button class="btn btn-outline-secondary" style="background-color: #b89aca;" type="submit">Search</button>
+      </form>
+
+      <a class="nav-link me-3" href="contact_us.html">Contact Us</a>
+      <span class="navbar-text">
+        🛒 <span id="cartCount" style="font-weight: bold;">0</span> Cart Items
+      </span>
+    </div>
+  </div>
+</nav>
+    <div class="container my-4">
+
+        <div class="text-center ">
+             <!-- <h1 style = "color: rgb(189, 127, 195)">Online Book Store</h1>
+            <p>Red Reverie Book store</p> -->
+            
+        </div>
+        
+
+        <div class="row text-center justify-content-center mb-4">
+            <h4 class="p-2" style="background-color: #e6d3f2; width: 100%;">Fictional Books Details</h4>
+        </div>
+
+        <!-- Book 1 -->
+        <div class="row mb-4 bg-white rounded shadow p-3 align-items-center">
+            <div class="col-md-4 text-center">
+                <img src="fiction/twistedlove.jpg" alt="Twisted Love" class="img-fluid rounded" style="max-height: 300px; width: auto;">
+            </div>
+            <div class="col-md-8">
+                <h3>TWISTED LOVE</h3>
+                <p><strong>Author:</strong>Anna Huang</p>
+                <p>Twisted Love by Ana Huang is a steamy romance about Ava Chen, a bright photographer with
+                 a traumatic past, and Alex Volkov, her brother’s cold, mysterious best friend.
+                  When Alex moves in next door to protect Ava, their fiery chemistry ignites a forbidden 
+                  love. As secrets unravel—including Ava’s repressed memories and Alex’s thirst
+                   for revenge—their bond is tested by betrayal, danger, and emotional healing.
+            </p>
+            <p>“If you wanted, I would burn down the world for you.”</p>
+            <p><strong>Price:</strong>  599/-</p>
+            <!-- Selling Status Progress Bar -->
+<div class="mt-3">
+  <label for="salesProgress" class="form-label" style="color: #5a3d70;">Selling Status</label>
+  <div class="progress" style="height: 20px; background-color: #e6d6ec;">
+    <div class="progress-bar" role="progressbar" style="width: 75%; background-color: #8a5ca0;" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">
+      75% Sold
+    </div>
+  </div>
+</div>
+                <button class="btn btn-outline-secondary mt-3 me-2"style="background-color: #b89aca ; color:white" onclick="addToCart()">🛒 Add to Cart</button>
+               <a href="registration.html" style="text-decoration: none;">
+  <button class="btn btn-outline-secondary mt-3" style="background-color: #b89aca; color: white;">
+    Buy Now
+  </button>
+</a>
+                
+            </div>
+        </div>
+
+        <!-- Book 2 -->
+        <div class="row mb-4 bg-white rounded shadow p-3 align-items-center">
+            <div class="col-md-4 text-center">
+                <img src="fiction/toogood.jpeg" alt="Too good to be true"  class="img-fluid rounded" style="max-height: 300px; width: auto;">
+            </div>
+            <div class="col-md-8">
+                <h3>TOO GOOD TO BE TRUE</h3>
+                <p><strong>Author:</strong> Prajakta Koli</p>
+                p>Too Good To Be True by Prajakta Koli is a heartfelt romance about Avani,
+                 a bookstore worker navigating grief and emotional baggage. 
+                 Her life shifts when she meets Aman, a mysterious stranger who seems
+                  perfect but maybe too perfect. As their bond deepens, the story explores 
+                  trust, healing, and the courage to love again.</p>
+
+               <p>“It’s not just about falling in love—it’s about learning to believe in it again.”</p>
+                <p><strong>Price:</strong> 499/-</p>
+
+                 <!-- Selling Status Progress Bar -->
+<div class="mt-3">
+  <label for="salesProgress" class="form-label" style="color: #5a3d70;">Selling Status</label>
+  <div class="progress" style="height: 20px; background-color: #e6d6ec;">
+    <div class="progress-bar" role="progressbar" style="width: 50%; background-color: #8a5ca0;" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">
+      50% Sold
+    </div>
+  </div>
+</div>
+                <button class="btn btn-outline-secondary mt-3 me-2"style="background-color: #b89aca ; color:white" onclick="addToCart()">🛒 Add to Cart</button>
+               <a href="registration.html" style="text-decoration: none;">
+  <button class="btn btn-outline-secondary mt-3" style="background-color: #b89aca; color: white;">
+    Buy Now
+  </button>
+</a>
+            </div>
+        </div>
+
+        <!-- Book 3 -->
+        <div class="row mb-4 bg-white rounded shadow p-3 align-items-center">
+            <div class="col-md-4 text-center">
+                <img src="fiction/shatterme.jpg"alt="Shatter me" class="img-fluid rounded" style="max-height: 300px; width: auto;">
+            </div>
+            <div class="col-md-8">
+                <h3>SHATTER ME</h3>
+                <p><strong>Author:</strong> Tahereh Mafi</p>
+                <p>Shatter Me by Tahereh Mafi is a dystopian YA novel about Juliette Ferrars,
+             a 17-year-old girl whose touch is lethal. Locked away for nearly a year, she’s seen
+             as a threat—until the oppressive regime wants to use her as a weapon.
+             As she battles isolation, discovers unexpected allies, and learns to embrace her
+             power, Juliette must decide: be a pawn or fight for freedom.</p>
+  
+             <p>“I have a curse. I have a gift. I am a monster. I'm more than human.”
+            </p>
+                <p><strong>Price:</strong> 799/-</p>
+                <!-- Selling Status Progress Bar -->
+<div class="mt-3">
+  <label for="salesProgress" class="form-label" style="color: #5a3d70;">Selling Status</label>
+  <div class="progress" style="height: 20px; background-color: #e6d6ec;">
+    <div class="progress-bar" role="progressbar" style="width: 70%; background-color: #8a5ca0;" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">
+      70% Sold
+    </div>
+  </div>
+</div>
+                <button class="btn btn-outline-secondary mt-3 me-2"style="background-color: #b89aca ; color:white" onclick="addToCart()">🛒 Add to Cart</button>
+               <a href="registration.html" style="text-decoration: none;">
+  <button class="btn btn-outline-secondary mt-3" style="background-color: #b89aca; color: white;">
+    Buy Now
+  </button>
+</a>
+            </div>
+        </div>
+
+        <!-- Book 4 -->
+        <div class="row mb-4 bg-white rounded shadow p-3 align-items-center">
+            <div class="col-md-4 text-center">
+                <img src="fiction/cheatsheet.jpg" alt="The Cheat sheet"  class="img-fluid rounded" style="max-height: 300px; width: auto;">
+            </div>
+            <div class="col-md-8">
+                <h3>THE CHEAT SHEET</h3>
+                <p><strong>Author:</strong> Sarah Adams</p>
+                <p>Twisted Love by Ana Huang is a steamy romance about Ava Chen, a bright photographer with
+                 a traumatic past, and Alex Volkov, her brother’s cold, mysterious best friend.
+                  When Alex moves in next door to protect Ava, their fiery chemistry ignites a forbidden 
+                  love. As secrets unravel—including Ava’s repressed memories and Alex’s thirst
+                   for revenge—their bond is tested by betrayal, danger, and emotional healing.</p>
+                   <p><strong>Price:</strong> 550/-</p>
+                <!-- Selling Status Progress Bar -->
+<div class="mt-3">
+  <label for="salesProgress" class="form-label" style="color: #5a3d70;">Selling Status</label>
+  <div class="progress" style="height: 20px; background-color: #e6d6ec;">
+    <div class="progress-bar" role="progressbar" style="width: 35%; background-color: #8a5ca0;" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">
+      35% Sold
+    </div>
+  </div>
+</div>
+                <button class="btn btn-outline-secondary mt-3 me-2"style="background-color: #b89aca ; color:white" onclick="addToCart()">🛒 Add to Cart</button>
+               <a href="registration.html" style="text-decoration: none;">
+  <button class="btn btn-outline-secondary mt-3" style="background-color: #b89aca; color: white;">
+    Buy Now
+  </button>
+</a>
+            </div>
+        </div>
+
+        <!-- Book 5 -->
+        <div class="row mb-4 bg-white rounded shadow p-3 align-items-center">
+            <div class="col-md-4 text-center">
+                <img src="fiction/ikwydls.jpg" alt="Better than the movies" class="img-fluid rounded" style="max-height: 300px; width: auto;">
+            </div>
+            <div class="col-md-8">
+                <h3>I KNOW WHAT YOU DID LAST SUMMER</h3>
+                <p><strong>Author:</strong>  Lois Duncan</p>
+                <p> I Know What You Did Last Summer is a suspenseful YA thriller where four teens—Julie,Ray, Barry,and 
+                Helen—cover up a fatal hit-and-run, only to be haunted a year later by someone who knows their secret and wants revenge.
+            </p>
+            <p>“ Some secrets refuse to stay buried.”</p>
+                <p><strong>Price:</strong> 499/-</p>
+                <!-- Selling Status Progress Bar -->
+<div class="mt-3">
+  <label for="salesProgress" class="form-label" style="color: #5a3d70;">Selling Status</label>
+  <div class="progress" style="height: 20px; background-color: #e6d6ec;">
+    <div class="progress-bar" role="progressbar" style="width: 50%; background-color: #8a5ca0;" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">
+      50% Sold
+    </div>
+  </div>
+</div>
+                <button class="btn btn-outline-secondary mt-3 me-2"style="background-color: #b89aca ; color:white" onclick="addToCart()">🛒 Add to Cart</button>
+               <a href="registration.html" style="text-decoration: none;">
+  <button class="btn btn-outline-secondary mt-3" style="background-color: #b89aca; color: white;">
+    Buy Now
+  </button>
+</a>
+            </div>
+        </div>
+
+    </div>
+
+    
+   
+</body>
+</html>

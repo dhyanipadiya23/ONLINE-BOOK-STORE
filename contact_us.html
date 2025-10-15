@@ -1,0 +1,142 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+    <title>Science Fiction Books</title>
+</head>
+<body style="background-color: rgb(246, 233, 248)">
+    <nav class="navbar navbar-expand-lg navbar-light bg-light shadow mb-3">
+  <div class="container-fluid">
+    <a class="navbar-brand fw-medium" href="#">📚The Book Vault </a>
+    <!-- <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarGenres" aria-controls="navbarGenres" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button> -->
+
+    <div class="collapse navbar-collapse" id="navbarGenres">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="home.html">Home</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="genresDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+             Book Genres
+          </a>
+          <ul class="dropdown-menu" aria-labelledby="genresDropdown">
+            <li><a class="dropdown-item" href="fiction.html">Fictional</a></li>
+            <li><a class="dropdown-item" href="sci-fiction.html">sci-Fiction</a></li>
+            <li><a class="dropdown-item" href="manga.html">Manga</a></li>
+            <li><a class="dropdown-item" href="horror.html">Horror</a></li>
+          </ul>
+        </li>
+      </ul>
+      <form class="d-flex me-3" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search books..." aria-label="Search">
+        <button class="btn btn-outline-secondary" style="background-color: #b89aca;" type="submit">Search</button>
+      </form>
+
+      <a class="nav-link me-3" href="contact_us.html">Contact Us</a>
+      <span class="navbar-text">
+        🛒 <span id="cartCount" style="font-weight: bold;">0</span> Cart Items
+      </span>
+    </div>
+  </div>
+</nav>
+    <!-- <!-Page Header with Purple Gradient Background and Increased Width --> 
+  <header class="text-center py-5 mb-4" style="background-color: rgb(224, 187, 228); color: white; width: 100%; margin-top: 30px;">
+    <div class="container">
+      <h1 class="fw-light">Contact Us</h1>
+      <p class="lead">We'd love to hear from you! Please fill out the form below or reach out via email or phone.</p>
+    </div>
+  </header> 
+
+  <!-- Contact Form -->
+  <!-- Enhanced Contact Form -->
+<div class="container my-5">
+  <div class="row justify-content-center">
+    <div class="col-md-8 col-lg-6">
+      <h3 class="text-center mb-4" style="color: #581C87;">Customer Inquiry</h3>
+      <form>
+        <!-- Name -->
+        <div class="mb-3">
+          <label for="custName" class="form-label" style="color: #581C87;">Full Name</label>
+          <input type="text" class="form-control" id="custName" placeholder="Your full name" required>
+        </div>
+
+        <!-- Email -->
+        <div class="mb-3">
+          <label for="custEmail" class="form-label" style="color: #581C87;">Email Address</label>
+          <input type="email" class="form-control" id="custEmail" placeholder="name@example.com" required>
+        </div>
+
+        <!-- Message -->
+        <div class="mb-3">
+          <label for="custMessage" class="form-label" style="color: #581C87;">Message</label>
+          <textarea class="form-control" id="custMessage" rows="4" placeholder="Write your message here..." required></textarea>
+        </div>
+
+        <!-- Inquiry Type -->
+        <div class="mb-3">
+          <label for="inquiryType" class="form-label" style="color: #581C87;">Inquiry Type</label>
+          <select class="form-select" id="inquiryType" required>
+            <option value="">Choose...</option>
+            <option value="order">Order Issue</option>
+            <option value="product">Product Info</option>
+            <option value="feedback">Feedback</option>
+            <option value="other">Other</option>
+          </select>
+        </div>
+
+        <!-- Newsletter Subscription -->
+        <div class="form-check mb-3">
+          <input class="form-check-input" type="checkbox" id="subscribeNewsletter">
+          <label class="form-check-label" for="subscribeNewsletter">
+            Subscribe to our newsletter
+          </label>
+        </div>
+
+        <!-- Rating Feedback -->
+        <div class="mb-3">
+          <label class="form-label" style="color: #581C87;">Rate Your Experience</label><br>
+          <div class="form-check form-check-inline">
+            <input class="form-check-input" type="radio" name="rating" id="rate1" value="1">
+            <label class="form-check-label" for="rate1">1</label>
+          </div>
+          <div class="form-check form-check-inline">
+            <input class="form-check-input" type="radio" name="rating" id="rate2" value="2">
+            <label class="form-check-label" for="rate2">2</label>
+          </div>
+          <div class="form-check form-check-inline">
+            <input class="form-check-input" type="radio" name="rating" id="rate3" value="3">
+            <label class="form-check-label" for="rate3">3</label>
+          </div>
+          <div class="form-check form-check-inline">
+            <input class="form-check-input" type="radio" name="rating" id="rate4" value="4">
+            <label class="form-check-label" for="rate4">4</label>
+          </div>
+          <div class="form-check form-check-inline">
+            <input class="form-check-input" type="radio" name="rating" id="rate5" value="5">
+            <label class="form-check-label" for="rate5">5</label>
+          </div>
+        </div>
+
+        <button type="submit" class="btn w-100" style="background-color: #b89aca;">Submit Inquiry</button>
+      </form>
+    </div>
+  </div>
+</div>
+
+  <!-- Footer -->
+  <footer class="text-center py-4" style="background-color: #F7E1FF;">
+    <div class="container">
+      <p class="mb-0" style="color: #4A2C56;">&copy; 2025 The Book Vault. All rights reserved.</p>
+      <p style="color: #4A2C56;">Contact: info@thebookvault.com | Phone: +1 234 567 8900</p>
+    </div>
+  </footer>
+
+    
+</body>
+</html>

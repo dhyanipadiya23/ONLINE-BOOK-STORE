@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+    <title>Fictin books</title>
+</head>
+<body style = "background-color: rgb(246, 233, 248)">
+  <!-- navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light shadow mb-3">
+  <div class="container-fluid">
+    <a class="navbar-brand fw-medium" href="#">📚The Book Vault </a>
+    <!-- <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarGenres" aria-controls="navbarGenres" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button> -->
+
+    <div class="collapse navbar-collapse" id="navbarGenres">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="home.html">Home</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="genresDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+             Book Genres
+          </a>
+          <ul class="dropdown-menu" aria-labelledby="genresDropdown">
+            <li><a class="dropdown-item" href="fiction.html">Fictional</a></li>
+            <li><a class="dropdown-item" href="sci-fiction.html">sci-Fiction</a></li>
+            <li><a class="dropdown-item" href="manga.html">Manga</a></li>
+            <li><a class="dropdown-item" href="horror.html">Horror</a></li>
+          </ul>
+        </li>
+      </ul>
+      <form class="d-flex me-3" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search books..." aria-label="Search">
+        <button class="btn btn-outline-secondary" style="background-color: #b89aca;" type="submit">Search</button>
+      </form>
+
+      <a class="nav-link me-3" href="contact_us.html">Contact Us</a>
+      <span class="navbar-text">
+        🛒 <span id="cartCount" style="font-weight: bold;">0</span> Cart Items
+      </span>
+    </div>
+  </div>
+</nav>
+<!-- navigation -->
+    <div class="text-center ">
+        <!-- <h1 style = "color: rgb(189, 127, 195)">Online Book Store</h1>
+        <p >The Book Vault</p> -->
+        <h3>Fictional Books Collection</h3>
+        </div>
+        <!-- <h3 style = "background-color: rgb(200, 162, 200)">Brows by Category</h3> -->
+         <div class="container">
+        <div class="table-responsive">
+        <table class="table ">
+        <thead>
+            <tr>
+                <th>Sr.NO.</th>
+                <th>Book Title</th>
+                <th>Author</th>
+                <th>Price</th>
+                <th>View Details</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <th>1</th>
+                <th> Twisted Love</th>
+                <th>Anna Huang</th>
+                <th>599/-</th>
+                <td>
+                     <button class="btn btn-sm" data-bs-toggle="modal" data-bs-target="#modal1" style="background-color: #b998cd;">View Details</button>
+                 </td>
+            </tr>
+            <tr>
+                <th>2</th>
+                <th>Too good to be true</th>
+                <th>Prajakta Koli</th>
+                <th>499/-</th>
+                <td>
+                     <button class="btn btn-sm" data-bs-toggle="modal" data-bs-target="#modal2" style="background-color: #b998cd;">View Details</button>
+                 </td>
+            </tr>
+            <tr>
+                <th>3</th>
+                <th>Shatter Me</th>
+                <th> Tahereh Mafi</th>
+                <th>799/-</th>
+                <td>
+                     <button class="btn btn-sm" data-bs-toggle="modal" data-bs-target="#modal3" style="background-color: #b998cd;">View Details</button>
+                 </td>
+            </tr>
+            <tr>
+                <th>4</th>
+                <th>The cheat sheet</th>
+                <th> Sarah Adams</th>
+                <th>550/-</th>
+                <td>
+                     <button class="btn btn-sm" data-bs-toggle="modal" data-bs-target="#modal4" style="background-color: #b998cd;">View Details</button>
+                 </td>
+            </tr>
+            <tr>
+                <th>5</th>
+                <th>I know what you did last summer</th>
+                <th> Lois Duncan</th>
+                <th>499/-</th>
+                 <td>
+                     <button class="btn btn-sm" data-bs-toggle="modal" data-bs-target="#modal5" style="background-color: #b998cd;">View Details</button>
+                 </td>
+            </tr>
+        </tbody>
+    </table>
+    </div>
+    <!-- Added View Details button here -->
+        <div class="row mb-3">
+        <div class="col text-end">
+          <button id="viewDetailsBtn" type="button" class="btn btn-l p-2" style="background-color: #b998cd; position: relative;">
+            View All Book Details
+          <span id="spinner" class="spinner-border spinner-border-sm ms-2" role="status" aria-hidden="true" style="display: none;"></span>
+          </button>
+    </div>
+    </div>
+    
+        <!-- <div class="row mb-3">
+  <div class="col text-end">
+    <button id="viewDetailsBtn" type="button" class="btn btn-outline-secondary" style="background-color: #b998cd; position: relative;">
+      <span id="btnText">
+        <a href="details_fiction.html" class="link-dark text-decoration-none">View All Book Details</a>
+      </span>
+      <span id="spinner" class="spinner-border spinner-border-sm ms-2" role="status" aria-hidden="true" style="display: none;"></span>
+    </button>
+  </div>
+</div>
+
+<script>
+  const button = document.getElementById('viewDetailsBtn');
+  const spinner = document.getElementById('spinner');
+  const btnText = document.getElementById('btnText');
+
+  button.addEventListener('click', () => {
+    spinner.style.display = 'inline-block';
+    btnText.style.opacity = '0.6';
+
+    setTimeout(() => {
+      spinner.style.display = 'none';
+      btnText.style.opacity = '1';
+      window.location.href = 'details_fiction.html';
+    }, 5000);
+  });
+</script> -->
+  </div>  
+  <!-- Modal 1 -->
+<div class="modal fade" id="modal1" tabindex="-1" aria-labelledby="modal1Label" aria-hidden="true">
+  <div class="modal-dialog"><div class="modal-content" style="background-color: #f2ebf6;">
+    <div class="modal-header" style="background-color: #ded0e6;">
+      <h5 class="modal-title">Twisted Love</h5>
+      <button class="btn-close" data-bs-dismiss="modal"></button>
+    </div>
+    <div class="modal-body">
+      <p><strong>Author:</strong>Anna Hyung </p>
+      <p><strong>Price:</strong> 599/-</p>
+      <p><strong>Description:</strong>Steamy romance about a guarded man and his best friend’s sister, tangled in secrets, obsession, and emotional healing.</p>
+      <p><strong>Author Bio:</strong> Ana Huang is a #1 New York Times bestselling author known for her steamy, emotionally charged contemporary romances that blend swoon-worthy love stories with complex characters.</p>
+    </div>
+  </div></div>
+</div>
+
+<!-- Modal 2 -->
+<div class="modal fade" id="modal2" tabindex="-1" aria-labelledby="modal2Label" aria-hidden="true">
+  <div class="modal-dialog"><div class="modal-content" style="background-color: #f2ebf6;">
+    <div class="modal-header" style="background-color: #ded0e6;">
+      <h5 class="modal-title">Too good to be true</h5>
+      <button class="btn-close" data-bs-dismiss="modal"></button>
+    </div>
+    <div class="modal-body">
+      <p><strong>Author:</strong> Prajakta koli</p>
+      <p><strong>Price:</strong> 499/-</p>
+      <p><strong>Description:</strong>A witty, heartfelt romance about a bookstore dreamer and the man who seems too perfect to be real.  </p>
+      <p><strong>Author Bio:</strong>Prajakta Koli, aka MostlySane, is an Indian content creator, actor, and debut author blending entertainment with social impact.</p>
+    </div>
+  </div></div>
+</div>
+
+<!-- Modal 3 -->
+<div class="modal fade" id="modal3" tabindex="-1" aria-labelledby="modal3Label" aria-hidden="true">
+  <div class="modal-dialog"><div class="modal-content" style="background-color: #f2ebf6;">
+    <div class="modal-header" style="background-color: #ded0e6;">
+      <h5 class="modal-title">Shatter Me</h5>
+      <button class="btn-close" data-bs-dismiss="modal"></button>
+    </div>
+    <div class="modal-body">
+      <p><strong>Author:</strong> Tahereh Mafi</p>
+      <p><strong>Price:</strong> 799/-</p>
+      <p><strong>Description:</strong>A dystopian tale of a girl whose touch can kill—and change the world.</p>
+      <p><strong>Author Bio:</strong> Tahereh Mafi is a bestselling Iranian-American author known for her lyrical prose and emotionally charged young adult novels, including the *Shatter Me* series.</p>
+    </div>
+  </div></div>
+</div>
+
+<!-- Modal 5-->
+<div class="modal fade" id="modal5" tabindex="-1" aria-labelledby="modal4Label" aria-hidden="true">
+  <div class="modal-dialog"><div class="modal-content" style="background-color: #f2ebf6;">
+    <div class="modal-header" style="background-color: #ded0e6;">
+      <h5 class="modal-title">I Know What You Did Last Summer</h5>
+      <button class="btn-close" data-bs-dismiss="modal"></button>
+    </div>
+    <div class="modal-body">
+      <p><strong>Author:</strong>Lois Duncan </p>
+      <p><strong>Price:</strong> 499/-</p>
+      <p><strong>Description:</strong>A suspenseful teen thriller about a deadly secret that refuses to stay buried.</p>
+      <p><strong>Author Bio:</strong> Lois Duncan was a pioneering American author best known for her suspenseful young adult thrillers and psychological mysteries.</p>
+    </div>
+  </div></div>
+</div>
+
+<!-- Modal 4 -->
+<div class="modal fade" id="modal4" tabindex="-1" aria-labelledby="modal5Label" aria-hidden="true">
+  <div class="modal-dialog"><div class="modal-content" style="background-color: #f2ebf6;">
+    <div class="modal-header" style="background-color: #ded0e6;">
+      <h5 class="modal-title">The Cheat Sheet</h5>
+      <button class="btn-close" data-bs-dismiss="modal"></button>
+    </div>
+    <div class="modal-body">
+      <p><strong>Author:</strong> Sarah Adams</p>
+      <p><strong>Price:</strong> 550/-</p>
+      <p><strong>Description:</strong>A charming friends-to-lovers romance between a football star and his secretly smitten best friend.</p>
+      <p><strong>Author Bio:</strong>Sarah Adams is a bestselling romance author known for her sweet, funny love stories with heartwarming Southern charm.</p>
+    </div>
+  </div></div>
+</div>
+
+
+<!-- Price Filter Section -->
+<div class="container my-4 p-3 rounded shadow" style="background-color: #e6d6ec; max-width: 400px;">
+  <h6 class="mb-2" style="color: #5a3d70;">Filter by Price</h6>
+  <label for="priceRange" class="form-label">Selected Price: ₹<span id="priceValue">200</span></label>
+  <input type="range" class="form-range" id="priceRange" min="200" max="2000" step="50" value="200" style="accent-color: #8a5ca0;">
+</div>
+
+<script>
+  const priceSlider = document.getElementById('priceRange');
+  const priceLabel = document.getElementById('priceValue');
+
+  priceSlider.addEventListener('input', () => {
+    priceLabel.textContent = priceSlider.value;
+    // Add filtering logic here if needed
+  });
+</script>
+<script>
+  const btn = document.getElementById('viewDetailsBtn');
+  const spinner = document.getElementById('spinner');
+
+  btn.addEventListener('click', () => {
+    // Disable the button and show spinner
+    btn.disabled = true;
+    spinner.style.display = 'inline-block';
+
+    // After 2.5 seconds, redirect
+    setTimeout(() => {
+      window.location.href = 'details_fiction.html';
+    }, 2000); // 2000 ms = 2 seconds
+  });
+</script>
+</body>
+</html>

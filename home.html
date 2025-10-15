@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+    <style>
+        .carousel-item img {
+  height: 30vh;
+  object-fit: cover;
+}
+
+    </style>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+    <title>Online Book Store</title>
+</head>
+<body style = "background-color: rgb(246, 233, 248)">
+    <!-- navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light shadow mb-3">
+  <div class="container-fluid">
+    <a class="navbar-brand fw-medium" href="#">📚The Book Vault </a>
+    <!-- <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarGenres" aria-controls="navbarGenres" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button> -->
+
+    <div class="collapse navbar-collapse" id="navbarGenres">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="genresDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+             Book Genres
+          </a>
+          <ul class="dropdown-menu" aria-labelledby="genresDropdown">
+            <li><a class="dropdown-item" href="fiction.html">Fictional</a></li>
+            <li><a class="dropdown-item" href="sci-fiction.html">sci-Fiction</a></li>
+            <li><a class="dropdown-item" href="manga.html">Manga</a></li>
+            <li><a class="dropdown-item" href="horror.html">Horror</a></li>
+          </ul>
+        </li>
+      </ul>
+       <!-- Search bar and Contact Us -->
+      <form class="d-flex me-3" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search books..." aria-label="Search">
+        <button class="btn btn-outline-secondary" style="background-color: #b89aca;" type="submit">Search</button>
+      </form>
+
+      <a class="nav-link me-3" href="contact_us.html">Contact Us</a>
+
+          
+      <span class="navbar-text">
+        🛒 <span id="cartCount" style="font-weight: bold;">0</span> Cart Items
+      </span>
+    </div>
+  </div>
+</nav>
+<!-- navigation -->
+                                                                                         
+    <div class="container">
+        <div id="bookCarousel" class="carousel slide mb-4" data-bs-ride="carousel">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="liers.jpg" class="d-block w-100" alt="Featured Book 1">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>Featured: We were liers</h5>
+        <p> A haunting tale of privilege, memory loss, and devastating secrets on a private island.</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="oneofus.jpg" class="d-block w-100" alt="Featured Book 2">
+      <div class="carousel-caption d-none d-md-block">
+        <h5> New Arrival: One Of Us Is Lying</h5>
+        <p>Teen murder mystery where four students become suspects after a classmate dies in detention.</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="manga/demonslayer.jpg" class="d-block w-100" alt="Featured Book 3">
+      <div class="carousel-caption d-none d-md-block ">
+        <h5>Bestseller: Demon Slayer</h5>
+        <p>Epic battles and emotional depth in manga form.</p>
+      </div>
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#bookCarousel" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#bookCarousel" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </button>
+</div>
+<div class="p-5 mb-4 rounded-3"style="background-color:rgb(224, 187, 228)">
+  <div class="container-fluid py-3 text-center">
+    <h2 class="display-6 fw-bold">🎉 Autumn Sale: Up to 50% Off!</h2>
+    <p class="col-md-8 mx-auto fs-5">Grab your favorite thrillers, manga, and sci-fi titles at unbeatable prices. Limited time only!</p>
+    <a href="sale.html" class="btn btn-dark btn-lg mt-2">Explore Sale</a>
+  </div>
+</div>
+<div class="text-center ">
+        <!-- <h1 style = "color: rgb(189, 127, 195)">Online Book Store</h1>
+        <strong>The Book Vault</strong> -->
+        <h4 class="mt-2">Brows by Category</h4>
+        <!-- <h3 style = "background-color: rgb(200, 162, 200)">Brows by Category</h3> -->
+    </div>        
+    <div class="row text-center justify-content-center">
+        <div class="col-2  me-2 p-2" style = "background-color: rgb(224, 187, 228)">
+            <h4><a href="fiction.html" class=" link-dark link-offset-2 link-underline link-underline-opacity-0 link-opacity-50-hover ">Fictional</a></h4>
+        </div>
+        <div class="col-2  me-2 p-2" style = "background-color: rgb(252, 229, 252)">
+            <h4><a href="sci-fiction.html" class="link-dark link-offset-2 link-underline link-underline-opacity-0 link-opacity-50-hover">Sci-fiction</a></h4>
+        </div>
+        <div class="col-2  me-2 p-2" style = "background-color: rgb(210, 145, 188)">
+            <h4><a href="manga.html" class="link-dark link-offset-2 link-underline link-underline-opacity-0 link-opacity-50-hover">Manga</a></h4>
+        </div>
+        <div class="col-2 me-2 p-2" style = "background-color: rgb(238, 206, 234)">
+            <h4><a href="horror.html" class="link-dark link-offset-2 link-underline link-underline-opacity-0 link-opacity-50-hover">Horror</a></h4>
+        </div>
+    </div>
+    
+    <div class="row text-center justify-content-center">
+        <h5>Description</h5>
+        <div class="col-2  me-2" style = "background-color: rgb(224, 187, 228)">
+            <small>A fiction book is a literary work created from the 
+                imagination, rather than based strictly on fact.
+             It tells stories that may be entirely invented or loosely
+              inspired by real events, featuring characters, settings, 
+              and plots designed to entertain, provoke thought, or
+               explore human experiences.</small>
+        </div>
+        <div class="col-2 me-2 " style = "background-color: rgb(252, 229, 252)">
+            <small>A Science Fiction Book explores imaginative, futuristic, 
+             and scientifically plausible worlds—where technology, space 
+             travel, time manipulation, or alien life push the boundaries 
+             of reality. These stories often grapple with ethical dilemmas,
+             societal evolution, and the human condition in settings that
+             range from distant galaxies to dystopian Earths.</small>
+        </div>
+        <div class="col-2 me-2" style = "background-color: rgb(210, 145, 188)">
+            <small>Manga is a popular style of Japanese comic art known for its unique storytelling and expressive characters.  
+                    It spans genres like action, romance, horror, fantasy, and slice-of-life, appealing to readers of all ages.  
+                    Manga is typically read right to left, maintaining traditional Japanese layout and pacing.  
+                    Artwork varies widely—from minimalist linework to highly detailed illustrations.  
+                    Its global influence can be seen in anime adaptations, cosplay culture, and fandoms around the world.  
+            </small>
+        </div>
+        <div class="col-2 me-2" style = "background-color: rgb(238, 206, 234)">
+            <small>A horror movie is a film designed to evoke fear, 
+             suspense, and psychological unease in its audience. These 
+             movies often feature unsettling themes like supernatural 
+             forces, monstrous creatures, psychological torment, or 
+             violent threats. The goal is to tap into primal emotions
+             —whether through jump scares, eerie atmospheres, or disturbing
+             imagery</small>
+        </div>
+    </div>
+    <div class="row text-center justify-content-center">
+        <h4 class="mt-2">New Arrivals</h4>
+        <div class="col-4  mb-2" style = "background-color: rgb(230, 205, 240)">
+            <h5>Kings of Sin Series </h5> 
+            <small>Featuring titles like King of Wrath, King of Pride,
+                 King of Greed, and King of Sloth</small>
+        </div>
+        <div class="col-4  mb-2 " style = "background-color: rgb(230, 205, 240)">
+            <h5>The Fury </h5>
+            <small>A murder mystery set on a private Greek island with
+                 a Hollywood twist</small>
+        </div>
+        <div class="col-4  mb-2" style = "background-color: rgb(230, 205, 240)">
+            <h5>White Horse </h5>
+            <small>Urban Native horror meets ghost story, with a haunted
+                 bracelet and a terrifying entity. </small>
+        </div>
+        
+    </div>
+    
+    <div class="row text-center justify-content-center">
+        <h4 class="mt-2">Best Sellers</h4>
+        <div class="col-4  mb-2" style = "background-color: rgb(224, 187, 228)">
+            <h5>I know what you did last summer</h5> 
+             <small>I Know What You Did Last Summer follows four teens haunted by a deadly secret
+             after a hit-and-run accident. A year later, someone begins tormenting them with 
+             anonymous threats, forcing them to confront guilt and fear. Suspense builds as the 
+             truth unravels and revenge closes in.</small>
+        </div>
+        <div class="col-4  mb-2" style = "background-color: rgb(224, 187, 228)">
+            <h5>Demon Slayer</h5>
+            <small>Demon Slayer: Kimetsu no Yaiba follows Tanjiro Kamado, a boy who becomes a demon slayer after his family is slaughtered.
+            His sister Nezuko, turned into a demon, travels with him as he seeks a cure and justice.
+            Tanjiro masters mystical breathing techniques to fight powerful demons threatening humanity.
+            With intense battles, emotional depth, and rich lore, the series explores sacrifice, resilience, and hope.
+            </small>
+        </div>
+        <div class="col-4  mb-2" style = "background-color: rgb(224, 187, 228)">
+            <h5>Paper Princess </h5>
+            <small> Paper Princess tells the story of Ella Harper, a street-smart girl thrust 
+             into the glamorous yet dangerous world of the Royal family. Surrounded by five 
+             ruthless brothers, Ella struggles with trust, desire, and survival.
+              As secrets unravel, she learns that behind every privilege lies a price.</small>
+        </div>
+        
+    </div>
+    
+</div>
+    <!-- <script src="js/bootstrap.js"></script> -->
+     
+</body>
+</html>

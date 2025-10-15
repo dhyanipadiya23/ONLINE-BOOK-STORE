@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+    <title>Horror Books</title>
+</head>
+<body style="background-color: rgb(246, 233, 248);">
+    <nav class="navbar navbar-expand-lg navbar-light bg-light shadow mb-3">
+  <div class="container-fluid">
+    <a class="navbar-brand fw-medium" href="#">📚The Book Vault </a>
+    <!-- <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarGenres" aria-controls="navbarGenres" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button> -->
+
+    <div class="collapse navbar-collapse" id="navbarGenres">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="home.html">Home</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="genresDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+             Book Genres
+          </a>
+          <ul class="dropdown-menu" aria-labelledby="genresDropdown">
+            <li><a class="dropdown-item" href="fiction.html">Fictional</a></li>
+            <li><a class="dropdown-item" href="sci-fiction.html">sci-Fiction</a></li>
+            <li><a class="dropdown-item" href="manga.html">Manga</a></li>
+            <li><a class="dropdown-item" href="horror.html">Horror</a></li>
+          </ul>
+        </li>
+      </ul>
+      <form class="d-flex me-3" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search books..." aria-label="Search">
+        <button class="btn btn-outline-secondary" style="background-color: #b89aca;" type="submit">Search</button>
+      </form>
+
+      <a class="nav-link me-3" href="contact_us.html">Contact Us</a>
+      <span class="navbar-text">
+        🛒 <span id="cartCount" style="font-weight: bold;">0</span> Cart Items
+      </span>
+    </div>
+  </div>
+</nav>
+    <div class="text-center">
+        <!-- <h1 style="color: rgb(189, 127, 195)">Online Book Store</h1>
+        <p>The Book Vault</p> -->
+        <h3>Horror Books Collection</h3>
+    </div>
+
+    <div class="container">
+        <div class="table-responsive">
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>Sr.NO.</th>
+                        <th>Book Title</th>
+                        <th>Author</th>
+                        <th>Price</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th>1</th>
+                        <th>The Shining</th>
+                        <th>Stephen King</th>
+                        <th>799/-</th>
+                    </tr>
+                    <tr>
+                        <th>2</th>
+                        <th>Dracula</th>
+                        <th>Bram Stoker</th>
+                        <th>699/-</th>
+                    </tr>
+                    <tr>
+                        <th>3</th>
+                        <th>The Haunting of Hill House</th>
+                        <th>Shirley Jackson</th>
+                        <th>650/-</th>
+                    </tr>
+                    <tr>
+                        <th>4</th>
+                        <th>It</th>
+                        <th>Stephen King</th>
+                        <th>820/-</th>
+                    </tr>
+                    <tr>
+                        <th>5</th>
+                        <th>Mexican Gothic</th>
+                        <th>Silvia Moreno-Garcia</th>
+                        <th>720/-</th>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="row mb-3">
+            <div class="col text-end">
+                <button type="button" class="btn btn-outline-secondary" style="background-color: #b998cd;">
+                    <a href="details_horror.html" class="link-dark text-decoration-none">View All Book Details</a>
+                </button>
+            </div>
+        </div>
+    </div>  
+</body>
+</html>
